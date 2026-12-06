@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">無権代理の人物関係と追認・催告</title>
+<desc id="desc">本人AはBに代理権を与えていない。BはAの代理人と名乗り相手方Cと契約する。表見代理が成立しない前提では、Aが追認しなければAに契約の効果は生じない。CはAに相当の期間を定めて追認の確答を催告でき、期間内にAが確答しなければ追認拒絶とみなされる。</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#334155"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#176b56"/></marker><marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#9a4d16"/></marker></defs>
+<rect width="960" height="500" rx="24" fill="#faf8f3"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" fill="#243047">
+<rect x="50" y="45" width="225" height="110" rx="16" fill="#fff" stroke="#ea9b44" stroke-width="2"/>
+<text x="162" y="87" font-size="25" font-weight="700">A　本人</text><text x="162" y="126" font-size="18">土地の所有者</text>
+<rect x="368" y="45" width="225" height="110" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480" y="87" font-size="25" font-weight="700">B　無権代理人</text><text x="480" y="126" font-size="18">Aの代理人と名乗る</text>
+<rect x="685" y="45" width="225" height="110" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="797" y="87" font-size="25" font-weight="700">C　相手方</text><text x="797" y="126" font-size="18">土地の買主</text>
+<path d="M280 108 L361 108" fill="none" stroke="#a1a1aa" stroke-width="3" stroke-dasharray="7 4"/>
+<path d="M311 96 L332 119 M332 96 L311 119" stroke="#a0503e" stroke-width="3"/>
+<text x="321" y="77" font-size="16">権限なし</text>
+<path d="M597 108 L677 108" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<text x="638" y="77" font-size="17">契約</text>
+<path d="M195 159 L195 270 L775 270 L775 164" fill="none" stroke="#176b56" stroke-width="3" marker-end="url(#b)"/>
+<text x="485" y="210" font-size="22" fill="#176b56" font-weight="700">A → C：追認するかどうかの意思表示</text>
+<text x="485" y="245" font-size="18" fill="#176b56">追認がなければ、Aに契約の効果は生じない</text>
+<path d="M835 159 L835 390 L115 390 L115 164" fill="none" stroke="#9a4d16" stroke-width="3" marker-end="url(#c)"/>
+<text x="478" y="331" font-size="21" fill="#9a4d16" font-weight="700">C → A：相当の期間を定めて確答を催告</text>
+<text x="478" y="366" font-size="19" fill="#9a4d16">期間内に確答なし → 追認拒絶とみなす</text>
+<text x="480" y="449" font-size="18">前提：表見代理は成立せず、まだ追認も取消しもされていない</text>
+<text x="480" y="477" font-size="16">民法113条・114条の基本を整理した学習用の図</text>
+</g></svg>
