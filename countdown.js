@@ -1,0 +1,4 @@
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else{root.ExamCountdown=api;const update=()=>document.querySelectorAll('[data-exam-date]').forEach(x=>x.textContent=api.label(x.dataset.examDate));update();setInterval(update,60000);document.addEventListener('visibilitychange',update)}})(globalThis,function(){'use strict';
+const jstDay=(now=new Date())=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const v=t=>p.find(x=>x.type===t).value;return `${v('year')}-${v('month')}-${v('day')}`};
+const days=(date,now=new Date())=>Math.round((Date.parse(date+'T00:00:00Z')-Date.parse(jstDay(now)+'T00:00:00Z'))/86400000);
+const label=(date,now)=>{const n=days(date,now);return n<0?'実施日を経過':n===0?'本日':'あと '+n+' 日'};return{jstDay,days,label};});

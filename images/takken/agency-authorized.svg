@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">代理権がある場合の人物関係図</title>
+<desc id="desc">本人Aが代理人Bに権限を与え、Bが権限内でAのためと示して相手方Cと契約する。契約の効果は本人Aと相手方Cに直接生じる。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8" fill="#334155"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8" fill="#176b56"/></marker></defs>
+<rect width="960" height="460" rx="24" fill="#faf8f3"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" fill="#243047">
+<rect x="360" y="25" width="240" height="100" rx="16" fill="#fff" stroke="#ea9b44" stroke-width="2"/>
+<text x="480" y="66" font-size="26" font-weight="700">A　本人</text><text x="480" y="98" font-size="19">土地の所有者</text>
+<rect x="60" y="275" width="240" height="100" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="180" y="317" font-size="26" font-weight="700">B　代理人</text><text x="180" y="350" font-size="19">Aのために契約する</text>
+<rect x="660" y="275" width="240" height="100" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="780" y="317" font-size="26" font-weight="700">C　相手方</text><text x="780" y="350" font-size="19">土地の買主</text>
+<path d="M390 128 L233 267" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="125" y="164" width="265" height="38" rx="8" fill="#faf8f3"/><text x="257" y="190" font-size="20">売却の代理権を与える</text>
+<path d="M594 130 L735 267" fill="none" stroke="#176b56" stroke-width="3" stroke-dasharray="8 5" marker-start="url(#green)" marker-end="url(#green)"/>
+<rect x="573" y="162" width="338" height="60" rx="8" fill="#faf8f3"/><text x="742" y="186" font-size="20" fill="#176b56">契約の効果は</text><text x="742" y="213" font-size="20" fill="#176b56" font-weight="700">A と C の間に直接生じる</text>
+<path d="M305 324 L650 324" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="281" font-size="20">権限内・Aのためと表示</text><text x="480" y="310" font-size="20" font-weight="700">B が C と契約</text>
+<text x="480" y="424" font-size="18">基本例：代理権の濫用・利益相反など、別の問題となる事情はない</text>
+</g></svg>
