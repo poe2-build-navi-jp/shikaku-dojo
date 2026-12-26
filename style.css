@@ -21,6 +21,9 @@
 .note-guide h2,.app-guide h2{margin-top:0}
 .note-guide ul,.app-guide ul{padding-left:25px}
 .note-guide li,.app-guide li{margin:8px 0}
+.note-paid-card{background:var(--pale);padding:24px;margin-top:40px;border:1px solid var(--line);border-top:3px solid var(--accent)}
+.note-paid-card h2{margin-top:0}
+@media(max-width:600px){.note-paid-card{padding:18px}}
 
 /* ===== Mobile usability redesign (2026-12-07) ===== */
 /* A4: scroll hint for tables (page background = var(--paper)) */
